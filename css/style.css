@@ -1,0 +1,82 @@
+/* style.css */
+
+/* Global Styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #D2B48C; /* Tan background */
+  color: #333;
+  margin: 0;
+}
+
+/* Navbar Overrides */
+.navbar {
+  background-color: #228B22 !important; /* Forest green */
+}
+
+.navbar .nav-link {
+  color: white !important;
+  font-weight: bold;
+}
+
+.navbar .nav-link.active {
+  text-decoration: underline;
+}
+
+.navbar .nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Card Styles */
+.card {
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Footer */
+footer {
+  background-color: #228B22;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #2F4F4F; /* Dark slate gray for headings */
+  margin-bottom: 20px;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Responsive spacing for sections */
+main .container {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+/* Text in cards */
+.card-body p {
+  font-size: 0.95rem;
+}
+
+/* Center text for welcome section */
+.text-center p.lead {
+  font-size: 1.1rem;
+}
+
+/* Small adjustments for mobile */
+@media (max-width: 576px) {
+  .navbar .navbar-brand img {
+    width: 40px;
+  }
+}
